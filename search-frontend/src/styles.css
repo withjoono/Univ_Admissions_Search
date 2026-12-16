@@ -180,6 +180,13 @@ svg {
   background:#f0f6f3;
 }
 
+/* T스쿨 생태계 홈 버튼 자리 (허브 home-button.js) */
+.hub-home-slot {
+  margin-left:auto;
+  display:inline-flex;
+  align-items:center;
+}
+
 .search-hero {
   background:#edf5f0;
   border-bottom:1px solid #dde9e0;
